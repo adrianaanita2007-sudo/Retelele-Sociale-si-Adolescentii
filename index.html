@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analiză Multidimensională: Rețele Sociale</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #020617;
+            color: #f1f5f9;
+            scroll-behavior: smooth;
+        }
+
+        .glass-panel {
+            background: rgba(30, 41, 59, 0.4);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 32px;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #60a5fa 0%, #c084fc 50%, #f472b6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-link:hover {
+            color: #60a5fa;
+            text-shadow: 0 0 10px rgba(96, 165, 250, 0.5);
+        }
+
+        .image-container {
+            overflow: hidden;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .image-container img {
+            transition: transform 0.7s ease;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .image-container:hover img {
+            transform: scale(1.05);
+        }
+
+        .text-justify { text-align: justify; }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #020617; }
+        ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+    <!-- Navigație -->
+    <nav class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-white/10 px-6 py-4 hidden lg:block">
+        <div class="max-w-7xl mx-auto flex justify-between items-center text-[10px] font-bold uppercase tracking-[0.2em] text-slate-400">
+            <a href="#hero" class="text-white hover:text-blue-400">Start</a>
+            <a href="#context" class="nav-link">Context</a>
+            <a href="#neuro" class="nav-link">Neuropsihologie</a>
+            <a href="#identitate" class="nav-link">Identitate</a>
+            <a href="#atentie" class="nav-link">Atenție</a>
+            <a href="#relatii" class="nav-link">Relații</a>
+            <a href="#riscuri" class="nav-link">Riscuri</a>
+            <a href="#oportunitati" class="nav-link text-emerald-400">Oportunități</a>
+            <a href="#concluzii" class="nav-link text-blue-400">Concluzii</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="min-h-screen flex items-center justify-center relative px-6 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=1920" class="w-full h-full object-cover opacity-20 filter grayscale" alt="Digital Background">
+        </div>
+        <div class="max-w-5xl text-center z-10" data-aos="fade-up">
+            <h1 class="text-5xl md:text-8xl font-extrabold leading-tight mb-8">
+                Influența <span class="gradient-text">Rețelelor Sociale</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-slate-400 font-light italic mb-12 tracking-wide">
+                Analiză Multidimensională asupra Comportamentului Adolescenților
+            </p>
+            <a href="#context" class="px-10 py-5 bg-white text-black rounded-full font-bold hover:bg-blue-500 hover:text-white transition-all transform hover:scale-105">Deschide Studiul</a>
+        </div>
+    </section>
+
+    <!-- 1. Contextul Digital -->
+    <section id="context" class="py-32 px-6 max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+            <div data-aos="fade-right">
+                <span class="text-blue-500 font-mono text-sm tracking-widest uppercase mb-4 block">Partea I</span>
+                <h2 class="text-4xl font-bold mb-8">Contextul Digital al Dezvoltării Adolescentine</h2>
+                <div class="space-y-6 text-lg text-slate-300 leading-relaxed text-justify">
+                    <p>Adolescența reprezintă o perioadă critică de tranziție, caracterizată prin reconfigurări neurobiologice majore și prin nevoia acută de definire a identității proprii în raport cu grupul de egali. În peisajul contemporan, această etapă nu mai este parcursă exclusiv în spații fizice, ci este mediată de platforme digitale care funcționează după algoritmi complecși de reținere a atenției.</p>
+                    <p>Rețelele sociale au încetat să fie simple instrumente de comunicare, devenind adevărate laboratoare sociale în care tinerii își testează imaginea, își caută validarea și își construiesc sistemele de valori. Problematica influenței acestora este una duală, implicând atât mecanisme de progres și conectivitate, cât și riscuri profunde la adresa sănătății mentale și a structurii comportamentale.</p>
+                </div>
+            </div>
+            <div class="image-container h-[500px]" data-aos="fade-left">
+                <img src=https://digitalwellnesslab.org/wp-content/uploads/2022/07/guide-cell-Featured-Image-800x500-1.png" alt="Teens and Tech">
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Mecanismele Neuropsihologice -->
+    <section id="neuro" class="py-32 px-6 bg-slate-900/30">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+            <div class="image-container h-[500px] order-2 lg:order-1" data-aos="zoom-in">
+                <img src="https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&q=80&w=800" alt="Brain and Neural Networks">
+            </div>
+            <div class="order-1 lg:order-2" data-aos="fade-left">
+                <span class="text-purple-500 font-mono text-sm tracking-widest uppercase mb-4 block">Partea II</span>
+                <h2 class="text-4xl font-bold mb-8">Mecanismele Neuropsihologice ale Dependenței de Validare</h2>
+                <div class="glass-panel p-8 text-lg text-slate-300 leading-relaxed text-justify">
+                    <p class="mb-6">Unul dintre cele mai subtile moduri în care rețelele sociale modelează comportamentul este prin exploatarea sistemului de recompensă al creierului. Adolescentul, aflat într-o fază de dezvoltare în care sensibilitatea la feedback-ul social este maximă, devine vulnerabil la fluxul continuu de dopamină generat de interacțiunile virtuale.</p>
+                    <p>Fiecare notificare, apreciere sau distribuire acționează ca o recompensă intermitentă, similară mecanismelor întâlnite în jocurile de noroc. Acest lucru duce la instalarea unui comportament compulsiv, în care tânărul simte nevoia de a verifica constant dispozitivul pentru a obține o nouă „doză” de confirmare socială. Pe termen lung, această stimulare excesivă poate reduce pragul de satisfacție pentru activitățile din viața reală care necesită efort susținut și răbdare, cum ar fi studiul sau lectura, favorizând o stare de neliniște atunci când accesul la tehnologie este restricționat.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Construcția Identității -->
+    <section id="identitate" class="py-32 px-6 max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-2 gap-16 items-start">
+            <div data-aos="fade-right">
+                <span class="text-pink-500 font-mono text-sm tracking-widest uppercase mb-4 block">Partea III</span>
+                <h2 class="text-4xl font-bold mb-8">Construcția Identității și Presiunea Perfecțiunii Digitale</h2>
+                <div class="space-y-6 text-lg text-slate-300 leading-relaxed text-justify">
+                    <p>În plan psihologic, procesul de formare a sinelui este puternic distorsionat de natura nerealistă a conținutului promovat online. Rețelele sociale încurajează prezentarea unei versiuni idealizate a vieții, o colecție de succese și momente estetice care omit dificultățile cotidiene.</p>
+                    <p>Adolescenții cad adesea în capcana comparației sociale ascendente, raportându-și propria realitate, neditată, la ecranele atent finisate ale colegilor sau ale influencerilor. Această disonanță alimentează o stare de nemulțumire cronică față de propriul aspect fizic și față de nivelul de trai, ducând la ceea ce specialiștii numesc <strong>dismorfie digitală</strong>.</p>
+                </div>
+            </div>
+            <div class="space-y-8" data-aos="fade-left">
+                <div class="image-container h-[400px]">
+                    <img src="https://montecristomagazine.com/wp-content/uploads/2022/03/MM_15-1_HR_DPS_Page_29_Image_0001_36.jpg" alt="Self Image Reflection">
+                </div>
+                <p class="text-slate-400 italic text-justify">Comportamentul se modifică spre o căutare obsesivă a unghiului perfect sau a filtrului care să mascheze imperfecțiunile, identitatea tânărului devenind un produs de marketing menit să atragă capital social virtual în detrimentul autenticității.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Eroziunea Atenției -->
+    <section id="atentie" class="py-32 px-6 bg-slate-900/30">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row gap-12 items-center mb-16">
+                <div class="md:w-1/2" data-aos="fade-right">
+                    <span class="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4 block">Partea IV</span>
+                    <h2 class="text-4xl font-bold mb-6">Eroziunea Atenției și Transformarea Proceselor Cognitive</h2>
+                    <p class="text-lg text-slate-300 text-justify">Impactul asupra funcțiilor cognitive este la fel de îngrijorător. Trecerea rapidă de la un videoclip de câteva secunde la un altul, specifică formatelor de tip scroll infinit, antrenează creierul pentru o procesare superficială și fragmentată a informației. Capacitatea de concentrare profundă, esențială pentru învățarea academică și pentru rezolvarea problemelor complexe, suferă un proces de atrofie funcțională.</p>
+                </div>
+                <div class="md:w-1/2 image-container h-[350px]" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800" alt="Digital Overload">
+                </div>
+            </div>
+            <p class="text-lg text-slate-300 text-justify glass-panel p-8" data-aos="fade-up">Adolescenții devin astfel dependenți de gratificarea instantanee, manifestând o rezistență scăzută la frustrare în situațiile care necesită timp și perseverență. Această modificare comportamentală se reflectă în scăderea performanțelor școlare și într-o dificultate crescută de a urmări un fir narativ lung sau o argumentație logică structurată, preferând în schimb fragmente de informație vizuală ușor de digerat, dar lipsite de profunzime.</p>
+        </div>
+    </section>
+
+    <!-- 5. Dinamica Relațiilor Interpersonale -->
+    <section id="relatii" class="py-32 px-6 max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-12 gap-12">
+            <div class="lg:col-span-7" data-aos="fade-right">
+                <span class="text-red-500 font-mono text-sm tracking-widest uppercase mb-4 block">Partea V</span>
+                <h2 class="text-4xl font-bold mb-8">Dinamica Relațiilor Interpersonale și Fenomenul FOMO</h2>
+                <div class="image-container h-[400px] mb-8">
+                    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=800" alt="People using phones together">
+                </div>
+                <p class="text-lg text-slate-300 text-justify">Relațiile sociale au migrat dintr-o sferă a calității și intimității către una a cantității și vizibilității. Apare fenomenul cunoscut sub numele de teama de a nu pierde ceva important (FOMO), care menține adolescentul într-o stare de hiper-vigilență și anxietate socială.</p>
+            </div>
+            <div class="lg:col-span-5 flex flex-col justify-end" data-aos="fade-left">
+                <p class="text-lg text-slate-300 text-justify mb-6">Această teamă nu se limitează doar la excluderea de la evenimente, ci se extinde la presiunea de a fi permanent „la curent” cu discursul colectiv online. În consecință, interacțiunile față în față devin adesea secundare sau sunt întrerupte de utilizarea telefonului, fenomenul subminând capacitatea de a citi indicii non-verbale și de a dezvolta empatie profundă.</p>
+                <div class="bg-red-900/20 p-8 rounded-3xl border border-red-500/30">
+                    <p class="italic text-red-200">Comunicarea prin ecrane permite o detașare emoțională care poate duce la o atitudine mai rece sau chiar agresivă, deoarece consecințele imediate ale cuvintelor asupra celuilalt nu sunt vizibile fizic.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Riscurile Agresiunii Online -->
+    <section id="riscuri" class="py-32 px-6 bg-red-950/10">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+            <div class="image-container h-[600px] relative" data-aos="zoom-out">
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800" alt="Digital Glitch/Cyberbullying">
+                <div class="absolute inset-0 bg-gradient-to-t from-red-950/80 to-transparent"></div>
+            </div>
+            <div data-aos="fade-left">
+                <span class="text-red-600 font-mono text-sm tracking-widest uppercase mb-4 block">Partea VI</span>
+                <h2 class="text-4xl font-bold mb-8">Riscurile Agresiunii Online și Bulele de Izolare Ideologică</h2>
+                <div class="space-y-6 text-lg text-slate-300 text-justify">
+                    <p>Mediul digital a extins granițele conflictelor interpersonale prin cyberbullying, o formă de hărțuire care nu se termină odată cu orele de curs, ci pătrunde în spațiul privat al adolescentului la orice oră. Anonimatul parțial și distanța fizică oferite de rețelele sociale scăd barierele inhibiției, transformând neînțelegerile banale în campanii de denigrare publică cu efecte psihologice devastatoare.</p>
+                    <p>În paralel, algoritmii de personalizare creează bule de ecou, expunând tinerii doar la opinii și valori care le confirmă propriile prejudecăți. Acest lucru duce la o rigidizare a comportamentului și la o incapacitate de a tolera diversitatea de opinii, favorizând polarizarea și, în unele cazuri, radicalizarea sau aderarea la grupuri care promovează comportamente de risc sau idei nocive.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Oportunități -->
+    <section id="oportunitati" class="py-32 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16" data-aos="fade-up">
+            <span class="text-emerald-500 font-mono text-sm tracking-widest uppercase mb-4 block">Partea VII</span>
+            <h2 class="text-4xl font-bold">Oportunități de Conectare și Dezvoltare Creativă</h2>
+        </div>
+        <div class="grid lg:grid-cols-3 gap-8">
+            <div class="lg:col-span-1 image-container h-full min-h-[300px]" data-aos="fade-right">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=800" alt="Collaboration and Learning">
+            </div>
+            <div class="lg:col-span-2 glass-panel p-10 flex flex-col justify-center" data-aos="fade-left">
+                <p class="text-lg text-slate-300 text-justify mb-6">Este esențial de menționat că influența rețelelor sociale nu este exclusiv negativă, platformele oferind și instrumente remarcabile pentru auto-exprimare și învățare. Pentru mulți adolescenți, spațiul virtual reprezintă o oportunitate de a descoperi comunități cu interese comune care nu sunt accesibile în mediul lor geografic imediat.</p>
+                <p class="text-lg text-slate-300 text-justify">Tinerii pot învăța abilități tehnice, pot accesa resurse educaționale de nivel global și pot dezvolta o conștiință civică prin participarea la mișcări sociale și ecologiste. Atunci când utilizarea este conștientă și moderată, rețelele sociale pot stimula creativitatea și pot oferi un sentiment de apartenență care sprijină stima de sine, demonstrând că tehnologia în sine este neutră, impactul său fiind determinat de modul și măsura în care este integrată în viața de zi cu zi.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Concluzii -->
+    <section id="concluzii" class="py-32 px-6 bg-slate-950 relative overflow-hidden border-t border-white/5">
+        <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+            <h2 class="text-5xl font-extrabold mb-12 gradient-text">Concluzii și Direcții de Adaptare</h2>
+            <div class="space-y-8 text-xl text-slate-300 text-justify leading-relaxed">
+                <p>În concluzie, rețelele sociale exercită o influență profundă și adesea ireversibilă asupra comportamentului adolescenților, modificând modul în care aceștia percep realitatea, se raportează la ceilalți și își gestionează propriile emoții. De la mecanismele de dependență dopaminergică până la transformarea proceselor cognitive și a dinamicii sociale, impactul este unul sistemic.</p>
+                <p>Provocarea societății actuale nu este eliminarea acestor tehnologii, ci educarea tinerilor în spiritul unei igiene digitale care să prioritizeze echilibrul între viața virtuală și cea reală. Dezvoltarea gândirii critice și a rezilienței emoționale rămân singurele bariere eficiente împotriva efectelor nocive ale algoritmilor, permițând adolescenților să navigheze în mediul digital fără a-și sacrifica sănătatea mentală sau autenticitatea propriei identități.</p>
+            </div>
+            
+            <div class="mt-24 text-slate-600 text-xs tracking-[0.5em] uppercase">
+                Proiect Realizat • 2026 • Analiză Comportamentală
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: false,
+            mirror: true
+        });
+    </script>
+</body>
+</html>
